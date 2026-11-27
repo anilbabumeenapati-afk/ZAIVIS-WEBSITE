@@ -41,7 +41,7 @@ export default function ContactPage() {
           <ContactForm />
         </section>
       </div>
-      <footer className="contact-footer"><Link href="/">← Back to ZAIVIS</Link><span>© {new Date().getFullYear()} ZAIVIS</span></footer>
+      <footer className="contact-footer"><Link href="/">← Back to ZAIVIS</Link><span>© {new Date().getFullYear()} ZAIVIS SYSTEMS PRIVATE LIMITED</span></footer>
     </main>
   );
 }

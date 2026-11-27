@@ -140,7 +140,7 @@ function Footer() {
       <div className="footer-bottom">
         <Brand dark />
         <span>Independent thinking. Production-grade engineering.</span>
-        <span>© {new Date().getFullYear()} ZAIVIS</span>
+        <span>© {new Date().getFullYear()} ZAIVIS SYSTEMS PRIVATE LIMITED</span>
       </div>
     </footer>
   );

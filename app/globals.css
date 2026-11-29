@@ -43,7 +43,12 @@ a { color: inherit; text-decoration: none; }
 .status-dot { display: inline-block; width: 6px; height: 6px; margin: 0 10px 1px 0; border-radius: 50%; background: var(--cyan); box-shadow: 0 0 12px rgba(116,230,245,.8); }
 .hero h1 { max-width: 900px; margin: 32px 0 25px; font-size: clamp(72px, 9.2vw, 142px); font-weight: 400; letter-spacing: -.085em; line-height: .91; }
 .hero h1 span { color: #a7b7bd; }
-.hero-subtitle { margin: 0 0 35px; color: rgba(236,243,244,.73); font-size: clamp(17px, 1.75vw, 22px); line-height: 1.55; letter-spacing: -.015em; }
+.hero-subtitle { margin: 0 0 14px; color: rgba(236,243,244,.73); font-size: clamp(17px, 1.75vw, 22px); line-height: 1.55; letter-spacing: -.015em; }
+.hero-description { max-width: 660px; margin: 0 0 25px; color: rgba(236,243,244,.73); font-size: 14px; line-height: 1.7; }
+.hero-actions { display: flex; align-items: center; gap: 22px; flex-wrap: wrap; }
+.hero-contact-link { min-height: 52px; display: inline-flex; align-items: center; gap: 10px; color: rgba(240,247,249,.88); font-size: 11px; transition: color .2s ease; }
+.hero-contact-link:hover { color: var(--cyan); }
+.hero-contact-link span { color: var(--cyan); font-size: 16px; }
 .button { min-height: 52px; width: max-content; display: inline-flex; align-items: center; justify-content: center; gap: 28px; padding: 0 19px; font-size: 11px; letter-spacing: .015em; transition: background .2s ease, color .2s ease, transform .2s ease; }
 .button:hover { transform: translateY(-2px); }
 .button-primary { background: var(--cyan); color: #07141a; }
@@ -297,6 +302,9 @@ a { color: inherit; text-decoration: none; }
   .hero-content { width: calc(100% - 40px); margin-top: 48px; }
   .hero h1 { margin-top: 27px; font-size: clamp(64px, 13.2vw, 98px); }
   .hero-subtitle { font-size: 17px; }
+  .hero-description { font-size: 14px; line-height: 1.65; margin-bottom: 20px; }
+  .hero-actions { align-items: flex-start; flex-direction: column; gap: 8px; }
+  .hero-contact-link { min-height: 42px; }
   .hero-side-note { display: none; }
   .hero-grid { background-size: 62px 62px; opacity: .16; }
   .hero-orbit { right: -170px; top: 17%; width: 390px; height: 390px; }

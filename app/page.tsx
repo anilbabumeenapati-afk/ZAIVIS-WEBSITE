@@ -71,10 +71,12 @@ function Hero() {
       <div className="hero-content">
         <p className="eyebrow"><span className="status-dot" /> Independent data &amp; AI engineering</p>
         <h1 id="hero-title">Intelligence,<br /><span>engineered.</span></h1>
-        <p className="hero-subtitle">Data. AI. Software.<br />Built for what’s next.</p>
-        <a className="button button-primary" href="#what-we-build">
-          Explore what we build <span className="button-arrow" aria-hidden="true">↓</span>
-        </a>
+        <p className="hero-subtitle">Engineering technology for a world that never stands still.</p>
+        <p className="hero-description">We work at the intersection of technology, intelligence and business to help organizations solve complex challenges, build better digital products and create capabilities for the future.</p>
+        <div className="hero-actions">
+          <a className="button button-primary" href="#what-we-build">Explore our capabilities <span className="button-arrow" aria-hidden="true">→</span></a>
+          <a className="hero-contact-link" href="/contact">Start a conversation <span aria-hidden="true">→</span></a>
+        </div>
       </div>
       <div className="hero-side-note" aria-hidden="true">
         <span>From raw signal</span><i /><span>to real-world impact</span>
